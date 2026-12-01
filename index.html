@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiostu — Política de Privacidad y Soporte / Privacy Policy &amp; Support</title>
+  <meta
+    name="description"
+    content="Política de privacidad, detalles de seguridad 100% offline y soporte oficial de Kiostu."
+  />
+  <style>
+    :root {
+      --bg: #070b0a;
+      --surface: #0f1614;
+      --surface-elevated: #16201d;
+      --border: #1e2d28;
+      --primary: #059669;
+      --primary-light: #10b981;
+      --gold: #d4af37;
+      --text: #f3f7f5;
+      --text-muted: #9cb0a8;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .emblem {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--surface-elevated);
+      border: 1.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 20px rgba(16, 185, 129, 0.16);
+    }
+
+    .brand-text h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary-light);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav {
+      display: flex;
+      gap: 14px;
+      margin-right: 4px;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--primary-light);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      margin-bottom: 16px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--primary-light);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .card.highlight {
+      border-color: rgba(212, 175, 55, 0.45);
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.06) 0%, var(--surface) 100%);
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary-light);
+      margin-top: 22px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    p strong {
+      color: var(--text);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 16px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      transition: opacity 0.15s ease;
+    }
+
+    .contact-btn:hover {
+      opacity: 0.9;
+    }
+
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      margin-top: 16px;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    body.lang-es [data-lang="es"],
+    body.lang-en [data-lang="en"] {
+      display: block;
+    }
+
+    body.lang-es span[data-lang="es"],
+    body.lang-en span[data-lang="en"],
+    body.lang-es a[data-lang="es"],
+    body.lang-en a[data-lang="en"] {
+      display: inline;
+    }
+  </style>
+</head>
+<body class="lang-es">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="emblem">USD$</div>
+        <div class="brand-text">
+          <h1>KIOSTU</h1>
+          <span>100% OFFLINE · PRIVATE LEDGER</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <nav>
+          <a href="#privacy" data-lang="es">Privacidad</a>
+          <a href="#privacy" data-lang="en">Privacy</a>
+          <a href="#support" data-lang="es">Soporte</a>
+          <a href="#support" data-lang="en">Support</a>
+        </nav>
+
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">ES</button>
+          <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== ESPAÑOL ==================== -->
+    <main data-lang="es">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        CERO SERVIDORES · CERO RASTREO · DATOS 100% LOCALES
+      </div>
+
+      <section id="privacy" class="card">
+        <h2>Política de Privacidad</h2>
+        <p class="meta">Última actualización: 30 de noviembre de 2026 · Aplicación: Kiostu</p>
+
+        <p>
+          <strong>Kiostu</strong> fue diseñada bajo una arquitectura estrictamente local
+          (<em>offline-first</em>). La aplicación funciona por completo en tu dispositivo y
+          <strong>no recopila, almacena, transmite ni comparte ningún dato personal ni financiero</strong>
+          con el desarrollador ni con terceros.
+        </p>
+
+        <h3>1. Datos que NO recopilamos</h3>
+        <ul>
+          <li>No requerimos registro de cuenta, correo electrónico ni inicio de sesión en la nube.</li>
+          <li>No incluimos publicidad, rastreadores de actividad, telemetría ni SDKs de analítica de terceros.</li>
+          <li>Tus productos, costos, precios, clientes, cuentas corrientes, pagos e imágenes permanecen exclusivamente dentro de tu dispositivo.</li>
+        </ul>
+
+        <h3>2. Almacenamiento local y cifrado</h3>
+        <ul>
+          <li><strong>Base de datos cifrada:</strong> Todos los registros se guardan en una base SQLite local protegida con cifrado <strong>SQLCipher AES-256</strong> cuya clave se genera y resguarda en el Keychain seguro de iOS vinculada únicamente a tu dispositivo físico.</li>
+          <li><strong>Copias de seguridad portables (.kiostu):</strong> Cuando elegís exportar un respaldo, el archivo se cifra en el dispositivo mediante <strong>AES-256-GCM y PBKDF2-SHA256</strong> con la contraseña que vos definás, y se comparte únicamente a través de la hoja nativa del sistema que vos elijas (Archivos, iCloud Drive, etc.).</li>
+          <li><strong>Protocolo de borrado rápido:</strong> Si activás la clave secundaria de privacidad en Ajustes, su ingreso elimina de forma irreversible la base local, las imágenes y la clave de cifrado del dispositivo.</li>
+        </ul>
+
+        <h3>3. Uso de permisos del dispositivo</h3>
+        <ul>
+          <li><strong>Face ID / Biometría:</strong> Se utiliza exclusivamente para facilitar la apertura local de la aplicación tras tu autorización. Kiostu nunca accede ni almacena tus datos biométricos (son gestionados por iOS).</li>
+          <li><strong>Cámara y Galería de Fotos:</strong> Se solicitan únicamente si decidís asignar una foto como ícono de un producto. La imagen se redimensiona y guarda en el almacenamiento privado de la app y jamás se sube a internet.</li>
+        </ul>
+
+        <h3>4. Responsabilidad del usuario</h3>
+        <p>
+          Dado que Kiostu no utiliza servidores externos ni nube propia, <strong>no existe recuperación remota de contraseñas ni copias alojadas por el desarrollador</strong>. La custodia del dispositivo, el recuerdo de tus claves y la realización periódica de respaldos cifrados (<code>.kiostu</code>) quedan bajo tu exclusiva responsabilidad.
+        </p>
+
+        <h3>5. Privacidad de menores</h3>
+        <p>
+          Kiostu es una herramienta de gestión comercial que no recopila información de ningún usuario, incluidos menores de edad.
+        </p>
+      </section>
+
+      <section id="support" class="card highlight">
+        <h2>Soporte y Ayuda</h2>
+        <p>
+          ¿Tenés dudas sobre el funcionamiento de Kiostu, copias de seguridad cifradas o encontraste algún problema técnico? Escribinos directamente por correo electrónico.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <p style="margin-bottom: 2px;"><strong>Correo de soporte oficial</strong></p>
+            <p style="margin-bottom: 0; font-size: 14px;">gabriel.roque093@gmail.com</p>
+          </div>
+          <a class="contact-btn" href="mailto:gabriel.roque093@gmail.com?subject=Soporte%20Kiostu">
+            Enviar consulta
+          </a>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Qué pasa si olvido mi contraseña principal?</div>
+          <p>
+            Por diseño de seguridad, tus claves se almacenan únicamente en el Keychain de tu iPhone y no pueden recuperarse de forma remota. Si olvidás la contraseña principal, deberás reinstalar la app (perdiendo los datos locales) y restaurar desde tu último archivo de respaldo cifrado <code>.kiostu</code> si disponés de uno.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Cómo paso mis datos a un iPhone nuevo?</div>
+          <p>
+            En tu iPhone anterior abrí <strong>Ajustes → Copia de Seguridad Cifrada → Exportar respaldo cifrado</strong> y guardá el archivo <code>.kiostu</code> en Archivos o iCloud Drive. En tu iPhone nuevo configurá tu clave de apertura y luego importá ese archivo desde <strong>Ajustes → Restaurar desde archivo</strong>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <main data-lang="en">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        NO SERVERS · NO TRACKING · 100% ON-DEVICE STORAGE
+      </div>
+
+      <section class="card">
+        <h2>Privacy Policy</h2>
+        <p class="meta">Last updated: November 30, 2026 · App: Kiostu</p>
+
+        <p>
+          <strong>Kiostu</strong> is built with a strict <em>offline-first</em> architecture. The
+          application operates entirely on your device and <strong>does not collect, store,
+          transmit, or share any personal, commercial, or financial data</strong> with the developer
+          or any third parties.
+        </p>
+
+        <h3>1. Data We Do NOT Collect</h3>
+        <ul>
+          <li>No account registration, email address, or cloud sign-in is required.</li>
+          <li>No third-party analytics, advertising SDKs, telemetry, or cross-app tracking are included.</li>
+          <li>All inventory records, costs, prices, customers, credit ledgers, payments, and product images remain exclusively on your device.</li>
+        </ul>
+
+        <h3>2. On-Device Storage &amp; Encryption</h3>
+        <ul>
+          <li><strong>Encrypted Local Database:</strong> Business records are stored in a local SQLite database protected with <strong>SQLCipher AES-256</strong> encryption, with a 256-bit key generated and stored solely in the iOS Keychain bound to your physical device.</li>
+          <li><strong>Portable Encrypted Backups (.kiostu):</strong> When you choose to export a backup, it is encrypted locally using <strong>AES-256-GCM and PBKDF2-SHA256</strong> with a user-defined password and handed exclusively to the native iOS Share Sheet you select (Files, iCloud Drive, etc.).</li>
+          <li><strong>Quick-Wipe Privacy Protocol:</strong> If enabled in Settings, entering the optional secondary password permanently deletes the local database, product images, and encryption key on the device.</li>
+        </ul>
+
+        <h3>3. Device Permissions</h3>
+        <ul>
+          <li><strong>Face ID / Biometrics:</strong> Used solely for convenient local unlocking of the app. Kiostu never accesses or stores biometric templates (handled exclusively by iOS).</li>
+          <li><strong>Camera &amp; Photo Library:</strong> Requested only if you choose to assign a photo as a product icon. Images are resized and stored inside the app's private local sandbox and are never uploaded.</li>
+        </ul>
+
+        <h3>4. User Responsibility</h3>
+        <p>
+          Because Kiostu does not operate external servers or cloud accounts, <strong>there is no
+          remote password recovery and no server-side copy of your data</strong>. Physical security
+          of your device, remembering your passwords, and creating periodic encrypted
+          (<code>.kiostu</code>) backups are solely your responsibility.
+        </p>
+
+        <h3>5. Children's Privacy</h3>
+        <p>
+          Kiostu is a business ledger utility and does not collect personal information from any
+          users, including children under 13.
+        </p>
+      </section>
+
+      <section class="card highlight">
+        <h2>Support &amp; FAQ</h2>
+        <p>
+          Need help using Kiostu, restoring an encrypted backup, or reporting a bug? Contact us
+          directly by email.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <p style="margin-bottom: 2px;"><strong>Official Support Email</strong></p>
+            <p style="margin-bottom: 0; font-size: 14px;">gabriel.roque093@gmail.com</p>
+          </div>
+          <a class="contact-btn" href="mailto:gabriel.roque093@gmail.com?subject=Kiostu%20Support">
+            Contact Support
+          </a>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">What if I forget my master password?</div>
+          <p>
+            By design, credentials are stored solely in your iPhone's Keychain and cannot be reset
+            remotely. If forgotten, you will need to reinstall Kiostu and restore your data from a
+            previously exported encrypted <code>.kiostu</code> backup file.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I transfer my data to a new iPhone?</div>
+          <p>
+            On your old iPhone, go to <strong>Settings → Encrypted Backup → Export encrypted
+            backup</strong> and save the <code>.kiostu</code> file to Files or iCloud Drive. On your
+            new iPhone, complete initial setup and import that file under <strong>Settings → Restore
+            from file</strong>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Kiostu · Gabriel Osvaldo Roqué
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var normalized = lang === 'en' ? 'en' : 'es';
+      document.body.className = 'lang-' + normalized;
+      document.documentElement.lang = normalized;
+      document.getElementById('btn-es').classList.toggle('active', normalized === 'es');
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+    }
+
+    (function initLanguage() {
+      var params = new URLSearchParams(window.location.search);
+      var forced = params.get('lang');
+      if (forced === 'en' || forced === 'es') {
+        setLang(forced);
+        return;
+      }
+      var browserLang = (navigator.language || 'es').toLowerCase();
+      setLang(browserLang.startsWith('es') ? 'es' : 'en');
+    })();
+  </script>
+</body>
+</html>
