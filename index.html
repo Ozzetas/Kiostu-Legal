@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kiostu — Política de Privacidad y Soporte / Privacy Policy &amp; Support</title>
+  <title>Kiostu — Agenda Privada de Stock, Fiados y Ganancias (100% Offline)</title>
   <meta
     name="description"
-    content="Política de privacidad, detalles de seguridad 100% offline y soporte oficial de Kiostu."
+    content="Kiostu es una agenda comercial privada 100% offline para iPhone: stock por unidad o peso, cuentas corrientes en USD$, ganancias netas reales, cifrado SQLCipher AES-256 y respaldos portables."
   />
+  <link rel="icon" type="image/png" href="./icon.png" />
   <style>
     :root {
       --bg: #070b0a;
@@ -17,6 +18,7 @@
       --primary: #059669;
       --primary-light: #10b981;
       --gold: #d4af37;
+      --warning: #f59e0b;
       --text: #f3f7f5;
       --text-muted: #9cb0a8;
       --radius: 16px;
@@ -41,9 +43,9 @@
     }
 
     .container {
-      max-width: 820px;
+      max-width: 920px;
       margin: 0 auto;
-      padding: 32px 20px 72px;
+      padding: 28px 20px 72px;
     }
 
     header {
@@ -52,7 +54,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding-bottom: 24px;
+      padding-bottom: 22px;
       border-bottom: 1px solid var(--border);
       margin-bottom: 32px;
     }
@@ -61,6 +63,8 @@
       display: flex;
       align-items: center;
       gap: 14px;
+      text-decoration: none;
+      color: inherit;
     }
 
     .emblem {
@@ -69,14 +73,16 @@
       border-radius: 12px;
       background: var(--surface-elevated);
       border: 1.5px solid var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      font-weight: 900;
-      font-size: 13px;
-      letter-spacing: 0.5px;
+      overflow: hidden;
+      flex-shrink: 0;
       box-shadow: 0 0 20px rgba(16, 185, 129, 0.16);
+    }
+
+    .emblem img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .brand-text h1 {
@@ -97,14 +103,14 @@
     .controls {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
     nav {
       display: flex;
       gap: 14px;
-      margin-right: 4px;
+      flex-wrap: wrap;
     }
 
     nav a {
@@ -144,19 +150,28 @@
       color: #ffffff;
     }
 
+    .hero {
+      background: linear-gradient(160deg, rgba(16, 185, 129, 0.1) 0%, var(--surface) 55%, rgba(212, 175, 55, 0.06) 100%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 34px 28px;
+      margin-bottom: 28px;
+    }
+
     .hero-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(16, 185, 129, 0.1);
+      background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(16, 185, 129, 0.35);
       color: var(--primary-light);
       padding: 6px 14px;
       border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      margin-bottom: 16px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
     }
 
     .dot {
@@ -166,12 +181,88 @@
       background: var(--primary-light);
     }
 
+    .hero-title {
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: -0.6px;
+      margin-bottom: 14px;
+    }
+
+    .hero-title .accent {
+      color: var(--gold);
+    }
+
+    .hero-lead {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin-bottom: 22px;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .pill {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: var(--surface-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      transition: border-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary-light);
+    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 28px;
       margin-bottom: 24px;
+      scroll-margin-top: 20px;
     }
 
     .card.highlight {
@@ -179,10 +270,27 @@
       background: linear-gradient(180deg, rgba(212, 175, 55, 0.06) 0%, var(--surface) 100%);
     }
 
+    .card.limits {
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--primary-light);
+      margin-bottom: 6px;
+    }
+
+    .section-kicker.gold {
+      color: var(--gold);
+    }
+
     h2 {
       font-size: 22px;
       font-weight: 800;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       letter-spacing: -0.3px;
     }
 
@@ -190,7 +298,7 @@
       font-size: 16px;
       font-weight: 700;
       color: var(--primary-light);
-      margin-top: 22px;
+      margin-top: 20px;
       margin-bottom: 8px;
     }
 
@@ -219,6 +327,75 @@
       color: var(--text);
     }
 
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .feature-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .feature-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h4 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      margin-bottom: 0;
+      line-height: 1.55;
+    }
+
+    .limits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .limit-item {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--warning);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .limit-item h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .limit-item p {
+      font-size: 14px;
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
     .meta {
       font-size: 13px;
       color: var(--gold);
@@ -239,22 +416,6 @@
       margin-top: 16px;
     }
 
-    .contact-btn {
-      display: inline-block;
-      background: var(--primary);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14px;
-      padding: 11px 18px;
-      border-radius: 10px;
-      transition: opacity 0.15s ease;
-    }
-
-    .contact-btn:hover {
-      opacity: 0.9;
-    }
-
     .faq-item {
       border-top: 1px solid var(--border);
       padding-top: 16px;
@@ -266,6 +427,14 @@
       color: var(--text);
       margin-bottom: 6px;
       font-size: 15px;
+    }
+
+    code {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: var(--text);
     }
 
     footer {
@@ -280,32 +449,45 @@
       display: none;
     }
 
-    body.lang-es [data-lang="es"],
-    body.lang-en [data-lang="en"] {
+    body.lang-es div[data-lang="es"],
+    body.lang-en div[data-lang="en"] {
       display: block;
     }
 
-    body.lang-es span[data-lang="es"],
-    body.lang-en span[data-lang="en"],
     body.lang-es a[data-lang="es"],
-    body.lang-en a[data-lang="en"] {
+    body.lang-en a[data-lang="en"],
+    body.lang-es span[data-lang="es"],
+    body.lang-en span[data-lang="en"] {
       display: inline;
+    }
+
+    @media (max-width: 600px) {
+      .hero,
+      .card {
+        padding: 22px 18px;
+      }
     }
   </style>
 </head>
 <body class="lang-es">
   <div class="container">
     <header>
-      <div class="brand">
-        <div class="emblem">USD$</div>
+      <a class="brand" href="#">
+        <div class="emblem">
+          <img src="./icon.png" alt="Kiostu" />
+        </div>
         <div class="brand-text">
           <h1>KIOSTU</h1>
           <span>100% OFFLINE · PRIVATE LEDGER</span>
         </div>
-      </div>
+      </a>
 
       <div class="controls">
         <nav>
+          <a href="#features" data-lang="es">Qué hace</a>
+          <a href="#features" data-lang="en">Features</a>
+          <a href="#limits" data-lang="es">Límites</a>
+          <a href="#limits" data-lang="en">Limits</a>
           <a href="#privacy" data-lang="es">Privacidad</a>
           <a href="#privacy" data-lang="en">Privacy</a>
           <a href="#support" data-lang="es">Soporte</a>
@@ -319,14 +501,341 @@
       </div>
     </header>
 
-    <!-- ==================== ESPAÑOL ==================== -->
-    <main data-lang="es">
-      <div class="hero-badge">
-        <span class="dot"></span>
-        CERO SERVIDORES · CERO RASTREO · DATOS 100% LOCALES
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div data-lang="es">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          APP PARA IPHONE · SIN INTERNET · SIN SUSCRIPCIONES NI NUBE
+        </div>
+        <h2 class="hero-title">
+          Tu agenda privada de stock, fiados y <span class="accent">ganancias reales en USD$</span>.
+        </h2>
+        <p class="hero-lead">
+          <strong>Kiostu</strong> reemplaza el cuaderno de papel y las planillas sueltas por una
+          bóveda comercial rápida y ordenada dentro de tu iPhone. Controlá mercadería por unidad o
+          por peso, registrá cuentas corrientes con precio congelado y conocé en el acto cuánta
+          ganancia neta ya cobraste y cuánto capital necesitás para reponer.
+        </p>
+        <div class="hero-pills">
+          <span class="pill">Stock por Unidad, 1g, 100g y 1kg</span>
+          <span class="pill">Mayoreo, Minoreo y Precio Especial</span>
+          <span class="pill">Cifrado SQLCipher AES-256</span>
+          <span class="pill">Respaldos .kiostu AES-256-GCM</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#features">Ver todo lo que hace</a>
+          <a class="btn-secondary" href="#limits">Alcance y restricciones</a>
+        </div>
       </div>
 
-      <section id="privacy" class="card">
+      <div data-lang="en">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          IPHONE APP · 100% OFFLINE · NO CLOUD OR SUBSCRIPTIONS
+        </div>
+        <h2 class="hero-title">
+          Your private ledger for inventory, credit tabs, and <span class="accent">real USD$ profit</span>.
+        </h2>
+        <p class="hero-lead">
+          <strong>Kiostu</strong> replaces paper notebooks and messy spreadsheets with a fast,
+          encrypted business ledger right on your iPhone. Track stock by unit or weight, manage
+          customer credit with frozen historical prices, and see your realized net profit and
+          restock capital at a glance.
+        </p>
+        <div class="hero-pills">
+          <span class="pill">Unit, 1g, 100g &amp; 1kg Pricing</span>
+          <span class="pill">Retail, Wholesale &amp; Custom Tiers</span>
+          <span class="pill">SQLCipher AES-256 Storage</span>
+          <span class="pill">Encrypted .kiostu Backups</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#features">Explore features</a>
+          <a class="btn-secondary" href="#limits">Scope &amp; limitations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== QUÉ HACE / FEATURES ==================== -->
+    <section id="features" class="card">
+      <div data-lang="es">
+        <div class="section-kicker">CAPACIDADES DE LA APP</div>
+        <h2>¿Para qué sirve Kiostu y qué podés hacer?</h2>
+        <p>
+          Pensada para comerciantes independientes, kioscos, feriantes y emprendedores que venden al
+          contado o fiado y quieren números exactos sin depender de conexión ni ceder sus datos a
+          terceros.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <span class="feature-tag">Inventario</span>
+            <h4>Por unidad o por peso exacto</h4>
+            <p>
+              Cargá productos por unidad o por gramos con barra deslizante de base de precio
+              (<strong>1 g</strong>, <strong>100 g</strong> o <strong>1 kg</strong>), categorías
+              personalizadas, alertas de stock bajo e íconos con foto local (cámara/galería) o
+              emoji.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Rentabilidad</span>
+            <h4>Costo, Mayoreo, Minoreo y Especial</h4>
+            <p>
+              Definí tu costo real de compra, precio mayorista y minorista viendo el margen en
+              <code>USD$</code> y <code>%</code> en vivo. Al vender, también podés asignar un
+              <strong>precio especial</strong> para ese cliente en el momento.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Fiados</span>
+            <h4>Cuentas corrientes con precio congelado</h4>
+            <p>
+              Registrá ventas al contado, fiadas, pagos mixtos con adelanto o <strong>deudas
+              manuales en USD$</strong> sin producto (con switch opcional para contarlas como
+              ganancia). Si después cambia el precio del catálogo, la deuda vieja no se altera.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Cobranzas</span>
+            <h4>Cobro total, por dinero o por cantidad</h4>
+            <p>
+              Saldá toda la cuenta de un cliente en un toque, anotá pagos parciales en efectivo o
+              cobrá una parte exacta de un fiado puntual (por ejemplo: <em>"pagó 2 de las 5
+              unidades"</em>).
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Tablero</span>
+            <h4>Total a cobrar, Ganancia Neta y Reposición</h4>
+            <p>
+              En la pantalla principal (con nombre editable de tu negocio) ves cuánto te deben, tu
+              <strong>Ganancia Neta real ya cobrada</strong> y el <strong>Total a reponer</strong>
+              en dólares para volver a comprar la mercadería entregada.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Privacidad</span>
+            <h4>Bóveda cifrada, Face ID y Backup portable</h4>
+            <p>
+              Protección con clave maestra, Face ID con ventana de sesión,
+              <strong>SQLCipher AES-256</strong> en disco, clave secundaria de borrado rápido y
+              exportación/restauración en un único archivo <code>.kiostu</code> cifrado con
+              <strong>AES-256-GCM</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="section-kicker">APP CAPABILITIES</div>
+        <h2>What is Kiostu for and what can you do?</h2>
+        <p>
+          Built for independent merchants, small shops, and solo sellers who track cash sales and
+          customer tabs and want exact financial visibility without cloud accounts or internet
+          dependency.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <span class="feature-tag">Inventory</span>
+            <h4>By unit or exact weight</h4>
+            <p>
+              Manage items by unit or grams using a quick base-price slider (<strong>1 g</strong>,
+              <strong>100 g</strong>, or <strong>1 kg</strong>), custom categories, low-stock
+              alerts, and local photo icons or emojis.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Pricing</span>
+            <h4>Cost, Retail, Wholesale &amp; Custom</h4>
+            <p>
+              Set real purchase cost, wholesale, and retail prices with live <code>USD$</code> and
+              <code>%</code> margin previews—plus an on-the-spot <strong>Custom price</strong>
+              option at checkout.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Credit Tabs</span>
+            <h4>Frozen historical pricing</h4>
+            <p>
+              Record cash, credit, mixed payments, or standalone <strong>USD$ manual debts</strong>
+              (with an optional profit toggle). Later price updates never alter previously recorded
+              customer debts.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Collections</span>
+            <h4>Full, partial amount, or per-quantity pay</h4>
+            <p>
+              Settle a customer's full balance in one tap, record partial cash payments, or mark a
+              specific quantity of an item as paid (e.g., <em>"paid 2 out of 5 units"</em>).
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Dashboard</span>
+            <h4>Receivables, Net Profit &amp; Restock</h4>
+            <p>
+              Customize your shop name and monitor total receivables, <strong>realized Net
+              Profit</strong> (based on collected funds minus cost), and the exact
+              <strong>Restock Capital</strong> required to replenish sold stock.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-tag">Security</span>
+            <h4>Encrypted vault, Face ID &amp; Backups</h4>
+            <p>
+              Protected by master password, Face ID session policy, on-device
+              <strong>SQLCipher AES-256</strong>, optional quick-wipe privacy password, and portable
+              <strong>AES-256-GCM</strong> encrypted <code>.kiostu</code> backup files.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LÍMITES Y RESTRICCIONES ==================== -->
+    <section id="limits" class="card limits">
+      <div data-lang="es">
+        <div class="section-kicker gold">TRANSPARENCIA ANTES DE USARLA</div>
+        <h2>Límites, alcance y restricciones</h2>
+        <p>
+          Para elegir bien una herramienta conviene saber tanto lo que hace como lo que queda
+          deliberadamente fuera de su alcance:
+        </p>
+
+        <div class="limits-grid">
+          <div class="limit-item">
+            <h4>Sin nube ni sincronización en tiempo real</h4>
+            <p>
+              Kiostu funciona en un solo dispositivo a la vez. No sincroniza automáticamente entre
+              varios teléfonos ni permite múltiples empleados conectados simultáneamente. Para
+              mudar datos a otro iPhone se usa el respaldo manual <code>.kiostu</code>.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Operación exclusiva en USD$</h4>
+            <p>
+              Toda la contabilidad interna trabaja en centavos exactos de dólar estadounidense
+              (<code>USD$</code>) para evitar errores de redondeo. No incluye multimoneda ni
+              conversión automática de cotizaciones.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>No es facturación electrónica ni contabilidad fiscal</h4>
+            <p>
+              Es una agenda de control comercial interno. No emite facturas legales ni tickets
+              fiscales, no se conecta con organismos tributarios ni reemplaza el asesoramiento de un
+              contador.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Sin recuperación remota de contraseñas</h4>
+            <p>
+              Al no existir cuentas ni servidores propios, nadie puede restablecer tu clave si la
+              olvidás ni recuperar datos borrados. Hacer backups cifrados periódicos depende
+              exclusivamente del usuario.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Límites de archivos e imágenes</h4>
+            <p>
+              Los respaldos importables tienen un tamaño máximo de 25 MB y las fotos de productos se
+              optimizan localmente a formato cuadrado compacto para mantener la app rápida.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Dispositivos compatibles</h4>
+            <p>
+              Diseñada específicamente para <strong>iPhone (iOS)</strong> en orientación vertical.
+              No cuenta con versión web ni interfaz dedicada para iPad.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="section-kicker gold">TRANSPARENCY BEFORE YOU START</div>
+        <h2>Scope, limits &amp; restrictions</h2>
+        <p>
+          Knowing what an app intentionally does <em>not</em> do is just as important as knowing
+          its features:
+        </p>
+
+        <div class="limits-grid">
+          <div class="limit-item">
+            <h4>No cloud or real-time multi-device sync</h4>
+            <p>
+              Kiostu is designed for single-device offline use. It does not automatically sync
+              across multiple phones or support concurrent multi-user access. Moving to a new iPhone
+              is done via manual encrypted <code>.kiostu</code> backups.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Single currency (USD$)</h4>
+            <p>
+              All calculations run in exact integer cents of US Dollars (<code>USD$</code>) to
+              eliminate floating-point rounding drift. Multi-currency and live exchange rates are
+              not included.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Not tax software or official invoicing</h4>
+            <p>
+              Kiostu is a personal business management ledger. It does not issue government-certified
+              electronic invoices, file taxes, or replace professional accounting advice.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>No remote password recovery</h4>
+            <p>
+              Because there are no external servers or user accounts, lost master passwords cannot
+              be reset remotely and wiped data cannot be restored without a prior encrypted backup
+              file.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Backup &amp; media limits</h4>
+            <p>
+              Imported backup files are capped at 25 MB and product photos are automatically resized
+              locally to keep storage fast and compact.
+            </p>
+          </div>
+
+          <div class="limit-item">
+            <h4>Supported devices</h4>
+            <p>
+              Purpose-built for <strong>iPhone (iOS)</strong> in portrait mode. There is no web
+              dashboard or dedicated iPad layout.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== POLÍTICA DE PRIVACIDAD ==================== -->
+    <section id="privacy" class="card">
+      <div data-lang="es">
+        <div class="section-kicker">DOCUMENTO LEGAL</div>
         <h2>Política de Privacidad</h2>
         <p class="meta">Última actualización: 30 de noviembre de 2026 · Aplicación: Kiostu</p>
 
@@ -366,48 +875,10 @@
         <p>
           Kiostu es una herramienta de gestión comercial que no recopila información de ningún usuario, incluidos menores de edad.
         </p>
-      </section>
-
-      <section id="support" class="card highlight">
-        <h2>Soporte y Ayuda</h2>
-        <p>
-          ¿Tenés dudas sobre el funcionamiento de Kiostu, copias de seguridad cifradas o encontraste algún problema técnico? Escribinos directamente por correo electrónico.
-        </p>
-
-        <div class="contact-box">
-          <div>
-            <p style="margin-bottom: 2px;"><strong>Correo de soporte oficial</strong></p>
-            <p style="margin-bottom: 0; font-size: 14px;">gabriel.roque093@gmail.com</p>
-          </div>
-          <a class="contact-btn" href="mailto:gabriel.roque093@gmail.com?subject=Soporte%20Kiostu">
-            Enviar consulta
-          </a>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-q">¿Qué pasa si olvido mi contraseña principal?</div>
-          <p>
-            Por diseño de seguridad, tus claves se almacenan únicamente en el Keychain de tu iPhone y no pueden recuperarse de forma remota. Si olvidás la contraseña principal, deberás reinstalar la app (perdiendo los datos locales) y restaurar desde tu último archivo de respaldo cifrado <code>.kiostu</code> si disponés de uno.
-          </p>
-        </div>
-
-        <div class="faq-item">
-          <div class="faq-q">¿Cómo paso mis datos a un iPhone nuevo?</div>
-          <p>
-            En tu iPhone anterior abrí <strong>Ajustes → Copia de Seguridad Cifrada → Exportar respaldo cifrado</strong> y guardá el archivo <code>.kiostu</code> en Archivos o iCloud Drive. En tu iPhone nuevo configurá tu clave de apertura y luego importá ese archivo desde <strong>Ajustes → Restaurar desde archivo</strong>.
-          </p>
-        </div>
-      </section>
-    </main>
-
-    <!-- ==================== ENGLISH ==================== -->
-    <main data-lang="en">
-      <div class="hero-badge">
-        <span class="dot"></span>
-        NO SERVERS · NO TRACKING · 100% ON-DEVICE STORAGE
       </div>
 
-      <section class="card">
+      <div data-lang="en">
+        <div class="section-kicker">LEGAL</div>
         <h2>Privacy Policy</h2>
         <p class="meta">Last updated: November 30, 2026 · App: Kiostu</p>
 
@@ -451,9 +922,52 @@
           Kiostu is a business ledger utility and does not collect personal information from any
           users, including children under 13.
         </p>
-      </section>
+      </div>
+    </section>
 
-      <section class="card highlight">
+    <!-- ==================== SOPORTE Y FAQ ==================== -->
+    <section id="support" class="card highlight">
+      <div data-lang="es">
+        <div class="section-kicker gold">ASISTENCIA</div>
+        <h2>Soporte y Preguntas Frecuentes</h2>
+        <p>
+          ¿Tenés dudas sobre el funcionamiento de Kiostu, copias de seguridad cifradas o encontraste
+          algún problema técnico? Escribinos directamente por correo electrónico.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <p style="margin-bottom: 2px;"><strong>Correo de soporte oficial</strong></p>
+            <p style="margin-bottom: 0; font-size: 14px;">gabriel.roque093@gmail.com</p>
+          </div>
+          <a class="btn-primary" href="mailto:gabriel.roque093@gmail.com?subject=Soporte%20Kiostu">
+            Enviar consulta
+          </a>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Qué pasa si olvido mi contraseña principal?</div>
+          <p>
+            Por diseño de seguridad, tus claves se almacenan únicamente en el Keychain de tu iPhone
+            y no pueden recuperarse de forma remota. Si olvidás la contraseña principal, deberás
+            reinstalar la app (perdiendo los datos locales) y restaurar desde tu último archivo de
+            respaldo cifrado <code>.kiostu</code> si disponés de uno.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Cómo paso mis datos a un iPhone nuevo?</div>
+          <p>
+            En tu iPhone anterior abrí <strong>Ajustes → Copia de Seguridad Cifrada → Exportar
+            respaldo cifrado</strong> y guardá el archivo <code>.kiostu</code> en Archivos o iCloud
+            Drive. En tu iPhone nuevo configurá tu clave de apertura y luego importá ese archivo
+            desde <strong>Ajustes → Restaurar desde archivo</strong>.
+          </p>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="section-kicker gold">HELP</div>
         <h2>Support &amp; FAQ</h2>
         <p>
           Need help using Kiostu, restoring an encrypted backup, or reporting a bug? Contact us
@@ -465,7 +979,7 @@
             <p style="margin-bottom: 2px;"><strong>Official Support Email</strong></p>
             <p style="margin-bottom: 0; font-size: 14px;">gabriel.roque093@gmail.com</p>
           </div>
-          <a class="contact-btn" href="mailto:gabriel.roque093@gmail.com?subject=Kiostu%20Support">
+          <a class="btn-primary" href="mailto:gabriel.roque093@gmail.com?subject=Kiostu%20Support">
             Contact Support
           </a>
         </div>
@@ -488,8 +1002,8 @@
             from file</strong>.
           </p>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
     <footer>
       © 2026 Kiostu · Gabriel Osvaldo Roqué
