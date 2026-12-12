@@ -327,6 +327,12 @@
       color: var(--text);
     }
 
+    .inline-link {
+      color: var(--primary-light);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
     .feature-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -366,6 +372,136 @@
       font-size: 14px;
       margin-bottom: 0;
       line-height: 1.55;
+    }
+
+    /* Planes Kiostu Pro */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+      margin-bottom: 18px;
+    }
+
+    .plan-card {
+      background: var(--surface-elevated);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .plan-card.monthly {
+      border-color: rgba(16, 185, 129, 0.55);
+    }
+
+    .plan-card.lifetime {
+      border-color: rgba(212, 175, 55, 0.65);
+    }
+
+    .plan-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .plan-name {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .plan-badge {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .plan-badge.emerald {
+      color: var(--primary-light);
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+
+    .plan-badge.gold {
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+    }
+
+    .plan-price {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--text);
+      line-height: 1.15;
+    }
+
+    .plan-price small {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .plan-card p {
+      font-size: 14px;
+      margin-bottom: 0;
+      line-height: 1.55;
+    }
+
+    .guarantee-box {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+
+    .guarantee-box p {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+
+    .legal-footnote {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    /* Estructura lista para galería de capturas de iPhone */
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .screenshot-frame {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .screenshot-frame img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .screenshot-caption {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
     }
 
     .limits-grid {
@@ -486,6 +622,8 @@
         <nav>
           <a href="#features" data-lang="es">Qué hace</a>
           <a href="#features" data-lang="en">Features</a>
+          <a href="#pricing" data-lang="es">Planes</a>
+          <a href="#pricing" data-lang="en">Pricing</a>
           <a href="#limits" data-lang="es">Límites</a>
           <a href="#limits" data-lang="en">Limits</a>
           <a href="#privacy" data-lang="es">Privacidad</a>
@@ -506,7 +644,7 @@
       <div data-lang="es">
         <div class="hero-badge">
           <span class="dot"></span>
-          APP PARA IPHONE · SIN INTERNET · SIN SUSCRIPCIONES NI NUBE
+          APP PARA IPHONE · 100% OFFLINE · SIN NUBE NI RASTREO
         </div>
         <h2 class="hero-title">
           Tu agenda privada de stock, fiados y <span class="accent">ganancias reales en tu moneda</span>.
@@ -519,21 +657,21 @@
           necesitás para reponer.
         </p>
         <div class="hero-pills">
-          <span class="pill">Moneda preferida a elección</span>
+          <span class="pill">7 días gratis · Mensual o Pago Único</span>
+          <span class="pill">5 idiomas (ES · EN · PT · FR · DE)</span>
           <span class="pill">Stock por Unidad, 1g, 100g y 1kg</span>
-          <span class="pill">Mayorista, Minorista y Precio Especial</span>
           <span class="pill">Cifrado SQLCipher AES-256</span>
         </div>
         <div class="hero-actions">
-          <a class="btn-primary" href="#features">Ver todo lo que hace</a>
-          <a class="btn-secondary" href="#limits">Alcance y restricciones</a>
+          <a class="btn-primary" href="#pricing">Ver planes Kiostu Pro</a>
+          <a class="btn-secondary" href="#features">Ver todo lo que hace</a>
         </div>
       </div>
 
       <div data-lang="en">
         <div class="hero-badge">
           <span class="dot"></span>
-          IPHONE APP · 100% OFFLINE · NO CLOUD OR SUBSCRIPTIONS
+          IPHONE APP · 100% OFFLINE · NO CLOUD OR TRACKING
         </div>
         <h2 class="hero-title">
           Your private ledger for inventory, credit tabs, and <span class="accent">real profit in your currency</span>.
@@ -545,14 +683,14 @@
           see your realized net profit and restock capital at a glance.
         </p>
         <div class="hero-pills">
-          <span class="pill">Choose Your Preferred Currency</span>
+          <span class="pill">7-Day Free Trial · Monthly or Lifetime</span>
+          <span class="pill">5 Languages (EN · ES · PT · FR · DE)</span>
           <span class="pill">Unit, 1g, 100g &amp; 1kg Pricing</span>
-          <span class="pill">Retail, Wholesale &amp; Custom Tiers</span>
           <span class="pill">SQLCipher AES-256 Storage</span>
         </div>
         <div class="hero-actions">
-          <a class="btn-primary" href="#features">Explore features</a>
-          <a class="btn-secondary" href="#limits">Scope &amp; limitations</a>
+          <a class="btn-primary" href="#pricing">View Kiostu Pro plans</a>
+          <a class="btn-secondary" href="#features">Explore features</a>
         </div>
       </div>
     </section>
@@ -705,6 +843,179 @@
       </div>
     </section>
 
+    <!-- ==================== CAPTURAS (ACTIVAR CUANDO AGREGUES PNG EN ./screenshots/) ====================
+    <section id="screenshots" class="card">
+      <div data-lang="es">
+        <div class="section-kicker">VISTA PREVIA EN IPHONE</div>
+        <h2>Así se ve Kiostu por dentro</h2>
+        <div class="screenshots-grid">
+          <div class="screenshot-frame">
+            <img src="./screenshots/01-catalog.png" alt="Catálogo y métricas de Kiostu" />
+            <div class="screenshot-caption">Tablero, stock y ganancias</div>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./screenshots/02-checkout.png" alt="Venta rápida y fiados en Kiostu" />
+            <div class="screenshot-caption">Venta por unidad o peso</div>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./screenshots/03-customers.png" alt="Cuentas corrientes de clientes" />
+            <div class="screenshot-caption">Fiados con precio congelado</div>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./screenshots/04-security.png" alt="Seguridad y respaldo cifrado" />
+            <div class="screenshot-caption">Bóveda AES-256 y backup</div>
+          </div>
+        </div>
+      </div>
+      <div data-lang="en">
+        <div class="section-kicker">IPHONE PREVIEW</div>
+        <h2>Inside Kiostu</h2>
+        <div class="screenshots-grid">
+          <div class="screenshot-frame">
+            <img src="./screenshots/01-catalog.png" alt="Kiostu catalog and metrics" />
+            <div class="screenshot-caption">Dashboard, stock &amp; net profit</div>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./screenshots/02-checkout.png" alt="Kiostu quick checkout" />
+            <div class="screenshot-caption">Unit &amp; weight checkout</div>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./screenshots/03-customers.png" alt="Customer credit tabs" />
+            <div class="screenshot-caption">Frozen-price credit tabs</div>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./screenshots/04-security.png" alt="Encrypted vault and backups" />
+            <div class="screenshot-caption">AES-256 vault &amp; backup</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    ==================== FIN CAPTURAS ==================== -->
+
+    <!-- ==================== PLANES Y SUSCRIPCIÓN (KIOSTU PRO) ==================== -->
+    <section id="pricing" class="card highlight">
+      <div data-lang="es">
+        <div class="section-kicker gold">KIOSTU PRO · APP STORE</div>
+        <h2>Planes transparentes, sin letras chicas</h2>
+        <p>
+          Probá Kiostu completo durante <strong>7 días sin cargo</strong> y elegí después cómo
+          preferís continuar: suscripción mensual flexible o pago único para desbloquear la app de
+          por vida. Ambos planes incluyen acceso completo 100% offline.
+        </p>
+
+        <div class="pricing-grid">
+          <div class="plan-card monthly">
+            <div class="plan-header">
+              <div class="plan-name">Mensual Pro</div>
+              <span class="plan-badge emerald">7 días gratis</span>
+            </div>
+            <div class="plan-price">$9.99 <small>USD / mes</small></div>
+            <p>
+              Comenzá con una <strong>prueba gratuita de 7 días</strong> (para cuentas elegibles de
+              Apple ID). Luego se renueva automáticamente cada mes. Podés cancelar en cualquier
+              momento desde los ajustes de tu Apple ID.
+            </p>
+          </div>
+
+          <div class="plan-card lifetime">
+            <div class="plan-header">
+              <div class="plan-name">Ilimitado Pro</div>
+              <span class="plan-badge gold">Pago único</span>
+            </div>
+            <div class="plan-price">$99.99 <small>USD · una sola vez</small></div>
+            <p>
+              Pagás una única vez y desbloqueás Kiostu Pro <strong>para siempre</strong>, sin cargos
+              recurrentes ni renovaciones. Vinculado a tu Apple ID para restaurar en tu iPhone
+              cuando lo necesites.
+            </p>
+          </div>
+        </div>
+
+        <div class="guarantee-box">
+          <p>
+            <strong>Tus datos nunca quedan secuestrados:</strong> si decidís cancelar tu suscripción
+            mensual y esta vence, tu inventario, clientes e historial siguen intactos en tu iPhone y
+            siempre tenés habilitado el botón para <strong>exportar tu respaldo cifrado
+            <code>.kiostu</code></strong> directamente desde la pantalla de bloqueo.
+          </p>
+        </div>
+
+        <p class="legal-footnote">
+          Los precios de referencia figuran en USD; el App Store muestra el monto exacto en tu
+          moneda local antes de confirmar cualquier compra. El pago se carga a tu cuenta de Apple ID
+          al confirmar (o al finalizar la prueba gratuita de 7 días). La suscripción mensual se
+          renueva automáticamente salvo que se cancele al menos 24 horas antes del cierre del
+          período vigente. Términos de uso regidos por el
+          <a
+            class="inline-link"
+            href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >EULA estándar de Apple</a>.
+        </p>
+      </div>
+
+      <div data-lang="en">
+        <div class="section-kicker gold">KIOSTU PRO · APP STORE</div>
+        <h2>Simple, transparent pricing</h2>
+        <p>
+          Try the full Kiostu experience with a <strong>7-day free trial</strong> and choose how you
+          want to continue: a flexible monthly subscription or a one-time Lifetime unlock. Both
+          options work 100% offline.
+        </p>
+
+        <div class="pricing-grid">
+          <div class="plan-card monthly">
+            <div class="plan-header">
+              <div class="plan-name">Monthly Pro</div>
+              <span class="plan-badge emerald">7 days free</span>
+            </div>
+            <div class="plan-price">$9.99 <small>USD / month</small></div>
+            <p>
+              Start with a <strong>7-day free trial</strong> (for eligible Apple ID accounts).
+              Automatically renews monthly afterward. Cancel anytime directly from your Apple ID
+              settings.
+            </p>
+          </div>
+
+          <div class="plan-card lifetime">
+            <div class="plan-header">
+              <div class="plan-name">Lifetime Pro</div>
+              <span class="plan-badge gold">One-time payment</span>
+            </div>
+            <div class="plan-price">$99.99 <small>USD · once</small></div>
+            <p>
+              Pay once and unlock Kiostu Pro <strong>permanently</strong> with zero recurring fees.
+              Tied to your Apple ID and restorable whenever you switch or reinstall on your iPhone.
+            </p>
+          </div>
+        </div>
+
+        <div class="guarantee-box">
+          <p>
+            <strong>Your data is never held hostage:</strong> if a monthly subscription expires,
+            your inventory, customers, and history remain safe on your iPhone and you can always
+            <strong>export an encrypted <code>.kiostu</code> backup</strong> directly from the
+            subscription screen.
+          </p>
+        </div>
+
+        <p class="legal-footnote">
+          Reference prices are listed in USD; the App Store displays the exact localized price in
+          your currency prior to purchase confirmation. Payment is charged to your Apple ID account
+          at confirmation of purchase (or after the 7-day free trial ends). Subscriptions renew
+          automatically unless canceled at least 24 hours before the end of the current period. Use
+          of Kiostu is governed by
+          <a
+            class="inline-link"
+            href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Apple's Standard EULA</a>.
+        </p>
+      </div>
+    </section>
+
     <!-- ==================== LÍMITES Y RESTRICCIONES ==================== -->
     <section id="limits" class="card limits">
       <div data-lang="es">
@@ -841,7 +1152,7 @@
       <div data-lang="es">
         <div class="section-kicker">DOCUMENTO LEGAL</div>
         <h2>Política de Privacidad</h2>
-        <p class="meta">Última actualización: 30 de noviembre de 2026 · Aplicación: Kiostu</p>
+        <p class="meta">Última actualización: 12 de diciembre de 2026 · Aplicación: Kiostu</p>
 
         <p>
           <strong>Kiostu</strong> fue diseñada bajo una arquitectura estrictamente local
@@ -853,29 +1164,36 @@
         <h3>1. Datos que NO recopilamos</h3>
         <ul>
           <li>No requerimos registro de cuenta, correo electrónico ni inicio de sesión en la nube.</li>
-          <li>No incluimos publicidad, rastreadores de actividad, telemetría ni SDKs de analítica de terceros.</li>
+          <li>No incluimos publicidad, rastreadores de actividad, telemetría ni SDKs de analítica o monetización de terceros.</li>
           <li>Tus productos, costos, precios, clientes, cuentas corrientes, pagos e imágenes permanecen exclusivamente dentro de tu dispositivo.</li>
         </ul>
 
         <h3>2. Almacenamiento local y cifrado</h3>
         <ul>
           <li><strong>Base de datos cifrada:</strong> Todos los registros se guardan en una base SQLite local protegida con cifrado <strong>SQLCipher AES-256</strong> cuya clave se genera y resguarda en el Keychain seguro de iOS vinculada únicamente a tu dispositivo físico.</li>
-          <li><strong>Copias de seguridad portables (.kiostu):</strong> Cuando elegís exportar un respaldo, el archivo se cifra en el dispositivo mediante <strong>AES-256-GCM y PBKDF2-SHA256</strong> con la contraseña que vos definás, y se comparte únicamente a través de la hoja nativa del sistema que vos elijas (Archivos, iCloud Drive, etc.).</li>
+          <li><strong>Copias de seguridad portables (.kiostu):</strong> Cuando elegís exportar un respaldo, el archivo se cifra en el dispositivo mediante <strong>AES-256-GCM y PBKDF2-SHA256</strong> con la contraseña que vos definís, y se comparte únicamente a través de la hoja nativa del sistema que vos elijas (Archivos, iCloud Drive, etc.).</li>
           <li><strong>Protocolo de borrado rápido:</strong> Si activás la clave secundaria de privacidad en Ajustes, su ingreso elimina de forma irreversible la base local, las imágenes y la clave de cifrado del dispositivo.</li>
         </ul>
 
-        <h3>3. Uso de permisos del dispositivo</h3>
+        <h3>3. Compras dentro de la app y Suscripciones (StoreKit 2)</h3>
+        <ul>
+          <li><strong>Procesamiento exclusivo de Apple:</strong> La prueba gratuita de 7 días, la suscripción mensual auto-renovable y la compra única Lifetime se procesan directamente a través del sistema nativo <strong>Apple StoreKit 2</strong>.</li>
+          <li><strong>Sin servidores propios ni datos de pago:</strong> Kiostu nunca accede, recopila ni almacena números de tarjeta, datos de facturación ni información de tu Apple ID. La validación del estado activo de tu plan se realiza de forma local en tu iPhone mediante los recibos firmados por Apple y se guarda en el Keychain local para mantener la operación offline.</li>
+          <li><strong>Términos de uso:</strong> Las compras y suscripciones se rigen por el <a class="inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Acuerdo de Licencia de Usuario Final (EULA) estándar de Apple</a>.</li>
+        </ul>
+
+        <h3>4. Uso de permisos del dispositivo</h3>
         <ul>
           <li><strong>Face ID / Biometría:</strong> Se utiliza exclusivamente para facilitar la apertura local de la aplicación tras tu autorización. Kiostu nunca accede ni almacena tus datos biométricos (son gestionados por iOS).</li>
           <li><strong>Cámara y Galería de Fotos:</strong> Se solicitan únicamente si decidís asignar una foto como ícono de un producto. La imagen se redimensiona y guarda en el almacenamiento privado de la app y jamás se sube a internet.</li>
         </ul>
 
-        <h3>4. Responsabilidad del usuario</h3>
+        <h3>5. Responsabilidad del usuario</h3>
         <p>
           Dado que Kiostu no utiliza servidores externos ni nube propia, <strong>no existe recuperación remota de contraseñas ni copias alojadas por el desarrollador</strong>. La custodia del dispositivo, el recuerdo de tus claves y la realización periódica de respaldos cifrados (<code>.kiostu</code>) quedan bajo tu exclusiva responsabilidad.
         </p>
 
-        <h3>5. Privacidad de menores</h3>
+        <h3>6. Privacidad de menores</h3>
         <p>
           Kiostu es una herramienta de gestión comercial que no recopila información de ningún usuario, incluidos menores de edad.
         </p>
@@ -884,7 +1202,7 @@
       <div data-lang="en">
         <div class="section-kicker">LEGAL</div>
         <h2>Privacy Policy</h2>
-        <p class="meta">Last updated: November 30, 2026 · App: Kiostu</p>
+        <p class="meta">Last updated: December 12, 2026 · App: Kiostu</p>
 
         <p>
           <strong>Kiostu</strong> is built with a strict <em>offline-first</em> architecture. The
@@ -896,7 +1214,7 @@
         <h3>1. Data We Do NOT Collect</h3>
         <ul>
           <li>No account registration, email address, or cloud sign-in is required.</li>
-          <li>No third-party analytics, advertising SDKs, telemetry, or cross-app tracking are included.</li>
+          <li>No third-party analytics, advertising SDKs, telemetry, third-party billing SDKs, or cross-app tracking are included.</li>
           <li>All inventory records, costs, prices, customers, credit ledgers, payments, and product images remain exclusively on your device.</li>
         </ul>
 
@@ -907,13 +1225,20 @@
           <li><strong>Quick-Wipe Privacy Protocol:</strong> If enabled in Settings, entering the optional secondary password permanently deletes the local database, product images, and encryption key on the device.</li>
         </ul>
 
-        <h3>3. Device Permissions</h3>
+        <h3>3. In-App Purchases &amp; Subscriptions (StoreKit 2)</h3>
+        <ul>
+          <li><strong>Processed Exclusively by Apple:</strong> The 7-day free trial, monthly auto-renewable subscription, and one-time Lifetime purchase are handled natively through <strong>Apple StoreKit 2</strong>.</li>
+          <li><strong>Zero Billing Data Collection:</strong> Kiostu never receives, processes, or stores payment card details, billing addresses, or Apple ID credentials. Entitlement verification runs locally on your iPhone using Apple-signed StoreKit 2 transactions and is cached in the iOS Keychain for offline operation.</li>
+          <li><strong>Terms of Use:</strong> Purchases and subscriptions are governed by <a class="inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple's Standard End User License Agreement (EULA)</a>.</li>
+        </ul>
+
+        <h3>4. Device Permissions</h3>
         <ul>
           <li><strong>Face ID / Biometrics:</strong> Used solely for convenient local unlocking of the app. Kiostu never accesses or stores biometric templates (handled exclusively by iOS).</li>
           <li><strong>Camera &amp; Photo Library:</strong> Requested only if you choose to assign a photo as a product icon. Images are resized and stored inside the app's private local sandbox and are never uploaded.</li>
         </ul>
 
-        <h3>4. User Responsibility</h3>
+        <h3>5. User Responsibility</h3>
         <p>
           Because Kiostu does not operate external servers or cloud accounts, <strong>there is no
           remote password recovery and no server-side copy of your data</strong>. Physical security
@@ -921,7 +1246,7 @@
           (<code>.kiostu</code>) backups are solely your responsibility.
         </p>
 
-        <h3>5. Children's Privacy</h3>
+        <h3>6. Children's Privacy</h3>
         <p>
           Kiostu is a business ledger utility and does not collect personal information from any
           users, including children under 13.
@@ -935,8 +1260,9 @@
         <div class="section-kicker gold">ASISTENCIA</div>
         <h2>Soporte y Preguntas Frecuentes</h2>
         <p>
-          ¿Tenés dudas sobre el funcionamiento de Kiostu, copias de seguridad cifradas o encontraste
-          algún problema técnico? Escribinos directamente por correo electrónico.
+          ¿Tenés dudas sobre el funcionamiento de Kiostu, tu suscripción, copias de seguridad
+          cifradas o encontraste algún problema técnico? Escribinos directamente por correo
+          electrónico.
         </p>
 
         <div class="contact-box">
@@ -947,6 +1273,27 @@
           <a class="btn-primary" href="mailto:developer.gabriel.roque093@gmail.com?subject=Soporte%20Kiostu">
             Enviar consulta
           </a>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Cómo cancelo mi suscripción o restauro mi compra Lifetime?</div>
+          <p>
+            Podés cancelar o gestionar tu suscripción mensual en cualquier momento desde
+            <strong>Ajustes de Kiostu → Gestionar suscripción</strong> o desde los ajustes de tu
+            Apple ID en iOS. Si reinstalaste la app o cambiaste de iPhone, tocá
+            <strong>Restaurar compras</strong> para recuperar tu plan activo o desbloqueo Lifetime
+            al instante.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">¿Qué pasa con mis datos si vence mi suscripción mensual?</div>
+          <p>
+            Tus productos, clientes, saldos y ventas nunca se borran. Cuando vence una suscripción
+            sin renovación, la pantalla de suscripción mantiene siempre habilitado el botón
+            <strong>Exportar respaldo cifrado (.kiostu)</strong> para que puedas retirar una copia
+            completa de tu información cuando quieras.
+          </p>
         </div>
 
         <div class="faq-item">
@@ -964,8 +1311,8 @@
           <p>
             En tu iPhone anterior abrí <strong>Ajustes → Copia de Seguridad Cifrada → Exportar
             respaldo cifrado</strong> y guardá el archivo <code>.kiostu</code> en Archivos o iCloud
-            Drive. En tu iPhone nuevo configurá tu clave de apertura y luego importá ese archivo
-            desde <strong>Ajustes → Restaurar desde archivo</strong>.
+            Drive. En tu iPhone nuevo configurá tu clave de apertura, restaurá tu compra con tu
+            Apple ID e importá ese archivo desde <strong>Ajustes → Restaurar desde archivo</strong>.
           </p>
         </div>
       </div>
@@ -974,8 +1321,8 @@
         <div class="section-kicker gold">HELP</div>
         <h2>Support &amp; FAQ</h2>
         <p>
-          Need help using Kiostu, restoring an encrypted backup, or reporting a bug? Contact us
-          directly by email.
+          Need help using Kiostu, managing your subscription, restoring an encrypted backup, or
+          reporting a bug? Contact us directly by email.
         </p>
 
         <div class="contact-box">
@@ -986,6 +1333,26 @@
           <a class="btn-primary" href="mailto:developer.gabriel.roque093@gmail.com?subject=Kiostu%20Support">
             Contact Support
           </a>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I cancel my subscription or restore my Lifetime purchase?</div>
+          <p>
+            You can manage or cancel your monthly subscription anytime from <strong>Kiostu Settings
+            → Manage subscription</strong> or in your iOS Apple ID subscription settings. If you
+            reinstall Kiostu or switch iPhones, tap <strong>Restore purchases</strong> to sync your
+            active plan or Lifetime unlock immediately.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">What happens to my data if my monthly subscription expires?</div>
+          <p>
+            Your inventory, customers, and sales are never deleted. If a monthly subscription
+            expires without renewal, the subscription screen keeps the <strong>Export encrypted
+            backup (.kiostu)</strong> button available so you always retain full access to your own
+            data.
+          </p>
         </div>
 
         <div class="faq-item">
@@ -1002,8 +1369,8 @@
           <p>
             On your old iPhone, go to <strong>Settings → Encrypted Backup → Export encrypted
             backup</strong> and save the <code>.kiostu</code> file to Files or iCloud Drive. On your
-            new iPhone, complete initial setup and import that file under <strong>Settings → Restore
-            from file</strong>.
+            new iPhone, complete initial setup, restore your purchase with your Apple ID, and import
+            that file under <strong>Settings → Restore from file</strong>.
           </p>
         </div>
       </div>
